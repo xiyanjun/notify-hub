@@ -1,5 +1,10 @@
 ---
 name: notify-hub
+displayName: 统一通知层
+slug: notify-hub
+version: 1.0.0
+author: hectorlee
+category: ai-agent
 description: |
   让 Agent 的产出自动送到你眼前：选股扫描、监控告警、日报周报，一键推送到飞书/企业微信/钉钉/Slack/Telegram/邮件群。
   This skill should be used when the user wants to send a message — text, structured card, or file — to one or
